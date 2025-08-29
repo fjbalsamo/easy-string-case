@@ -1,5 +1,5 @@
 
-# string-case
+# easy-string-case
 
 > **TypeScript library to convert strings between different case formats.**
 
@@ -18,7 +18,7 @@
 ## Installation
 
 ```
-npm install string-case
+npm install easy-string-case
 ```
 
 ---
@@ -26,7 +26,7 @@ npm install string-case
 ## Basic Usage
 
 ```ts
-import { StringCase } from 'string-case';
+import { StringCase } from 'easy-string-case';
 
 StringCase.toCamelCase('hello world'); // 'helloWorld'
 StringCase.toPascalCase('foo_bar-baz'); // 'FooBarBaz'

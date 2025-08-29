@@ -1,7 +1,7 @@
 {
-  "name": "string-case",
+  "name": "easy-string-case",
   "version": "1.0.0",
-  "description": "Librería para convertir strings entre distintos formatos de case.",
+  "description": "TypeScript library to convert strings between different case formats.",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "scripts": {
