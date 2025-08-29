@@ -1,0 +1,6 @@
+src/
+test/
+__tests__/
+tsconfig.json
+jest.config.js
+coverage/
